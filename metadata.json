@@ -1,0 +1,6 @@
+
+{
+  "name": "Smart Farmer Chatbot",
+  "description": "An AI-powered chatbot to assist farmers with multilingual support, weather information, market prices, calculators, and budgeting.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "tts-server",
+  "version": "1.0.0",
+  "description": "TTS server for smart farmer chatbot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "google-tts-api": "^0.0.6",
+    "node-fetch": "^3.3.2"
+  }
+}
